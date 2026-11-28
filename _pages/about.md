@@ -11,10 +11,14 @@ redirect_from:
   Everything else on the homepage comes from the files in _data/.
 -->
 
-I'm an MSc student in Electrical Engineering (Electronic Systems) at
-**Eindhoven University of Technology**, where I work in the Electronic Systems
-group on **reprogrammable hardware for spiking neural networks**.
-Before TU/e I received a B.Sc. in Electrical Engineering and Automation from
+I'm a PhD candidate in the **Neuromorphic Edge Computing Systems (NECS) Lab** at
+**Eindhoven University of Technology**, supervised by Prof. Federico Corradi and
+Prof. Sander Stuijk. I work on **neuromorphic computing and asynchronous digital
+design**: I build *Spyqe*, a framework that takes asynchronous neuromorphic circuits
+from Python all the way to layout.
+
+Before the PhD I received an M.Sc. in Electrical Engineering (Electronic Systems)
+from TU/e and a B.Sc. in Electrical Engineering and Automation from
 **Zhejiang University**.
 
 I like hardware that only does work when something happens:

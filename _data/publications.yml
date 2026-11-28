@@ -1,5 +1,5 @@
 # Newest first. The section stays hidden while this list is empty.
-# Remove the [] below and uncomment / copy the template to add a paper.
+# Source: https://scholar.google.com/citations?user=esgE3gcAAAAJ
 #
 # - title: "Title of the paper"
 #   authors: "**Zhanbo Shen**, Co Author, Federico Corradi"   # inline Markdown
@@ -12,4 +12,35 @@
 #     - { label: "Code", url: "https://github.com/Mlevngr/xxx" }
 #   note: "One sentence about the contribution."             # optional
 
-[]
+- title: "From Python to Layout: The Spyqe Framework for Generating Asynchronous Neuromorphic Circuits"
+  authors: "**Zhanbo Shen**, Sander Stuijk, Federico Corradi"
+  venue: "IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)"
+  year: 2026
+  badge: "Conference"
+  links:
+    - { label: "TU/e Research Portal", url: "https://research.tue.nl/p/en/research-outputs/scze5rqmr9f2-57f5257e-53b8-4371-88ce-c1f9af6023e6" }
+    - { label: "Scholar", url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=esgE3gcAAAAJ&citation_for_view=esgE3gcAAAAJ:9yKSN-GCB0IC" }
+
+- title: "Beyond Static Power: Asynchronous vs. Clock-Gated Integrate-and-Fire Layers in a Standard-Cell Flow"
+  authors: "**Zhanbo Shen**, Henk Corporaal, Sander Stuijk, Federico Corradi"
+  venue: "IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)"
+  year: 2026
+  badge: "Conference"
+  links:
+    - { label: "Scholar", url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=esgE3gcAAAAJ&citation_for_view=esgE3gcAAAAJ:d1gkVwhDpl0C" }
+
+- title: "Spike Vision: A Fully Spiking Neural Network Transformer-Inspired Model for Dynamic Vision Sensors"
+  authors: "**Zhanbo Shen**, Federico Corradi"
+  venue: "58th Asilomar Conference on Signals, Systems, and Computers, pp. 1537–1541"
+  year: 2024
+  badge: "Conference"
+  links:
+    - { label: "Scholar", url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=esgE3gcAAAAJ&citation_for_view=esgE3gcAAAAJ:u-x6o8ySG0sC" }
+
+- title: "Accelerated Spiking Convolutional Neural Networks for Scalable Population Genomics"
+  authors: "Federico Corradi, **Zhanbo Shen**, H. Zhao, Nikolaos Alachiotis"
+  venue: "14th International Symposium on Highly Efficient Accelerators and Reconfigurable Technologies (HEART)"
+  year: 2024
+  badge: "Conference"
+  links:
+    - { label: "Scholar", url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=esgE3gcAAAAJ&citation_for_view=esgE3gcAAAAJ:u5HHmVD_uO8C" }

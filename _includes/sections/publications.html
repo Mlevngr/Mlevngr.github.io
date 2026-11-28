@@ -3,7 +3,7 @@
   <li class="card pub">
     {% if pb.image %}<img class="pub__img" src="{{ pb.image | relative_url }}" alt="" loading="lazy">{% endif %}
     <div class="pub__body">
-      <p class="pub__meta mono">{% if pb.badge %}<span class="badge">{{ pb.badge }}</span> {% endif %}{{ pb.venue }}{% if pb.year %} · {{ pb.year }}{% endif %}</p>
+      <p class="pub__meta mono">{% if pb.badge %}<span class="badge">{{ pb.badge }}</span> {% endif %}{% if pb.venue and pb.venue != "" %}{{ pb.venue }}{% if pb.year %} · {% endif %}{% endif %}{{ pb.year }}</p>
       <h3>{{ pb.title }}</h3>
       <p class="pub__authors">{{ pb.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
       {% if pb.note %}<p class="muted">{{ pb.note }}</p>{% endif %}
