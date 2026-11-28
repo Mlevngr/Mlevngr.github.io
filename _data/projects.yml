@@ -12,8 +12,8 @@
   tags: [Edge AI, Neuromorphic, Co-design]
   bullets:
     - "NWO-funded consortium of UT, TU/e, Toyota and imec that co-designs devices, circuits, algorithms and systems for edge AI."
-    - "*Spyqe*: an asynchronous neuromorphic circuit design framework, from Python to layout."
-    - "*Beyond Static Power*: asynchronous vs. clock-gated integrate-and-fire layers in a standard-cell flow."
+    - "*Spyqe*: generates asynchronous neuromorphic circuits from Python to layout, across PDKs (IHP 130 nm, GF 22 nm)."
+    - "*Beyond Static Power*: a study of when asynchronous logic beats clock gating for integrate-and-fire layers in a standard-cell flow."
   links: []
 
 - title: "Spyqe"
@@ -23,7 +23,8 @@
   featured: true
   tags: [Neuromorphic, Asynchronous, Digital Circuits Design]
   bullets:
-    - "Asynchronous neuromorphic circuits design framework"
+    - "Generates asynchronous neuromorphic circuits from a Python description down to layout."
+    - "Cross-PDK: demonstrated on IHP 130 nm and GlobalFoundries 22 nm."
   links:
     - { label: "Publication", url: "https://research.tue.nl/p/en/research-outputs/scze5rqmr9f2-57f5257e-53b8-4371-88ce-c1f9af6023e6" }
 
