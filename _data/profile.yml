@@ -8,7 +8,7 @@ name_local: "沈展博"
 avatar: "/images/avatar.jpg"      # square crop of images/ZhanboShen.jpg
 chip_label: "U1 · ZS"            # silkscreen label printed under the avatar "chip"
 
-role: "PhD student NECS lab · Electronic Systems · Electrical Engineering"
+role: "Event-driven neuromorphic hardware designer"
 affiliation: "Eindhoven University of Technology"
 affiliation_url: "https://www.tue.nl/en/"
 location: "Eindhoven, the Netherlands"
