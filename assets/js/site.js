@@ -131,7 +131,9 @@
     tau: 0.9,           // membrane leak time constant (s)
     threshold: 1,
     refractory: 0.35,   // s
-    inputRate: 0.13,    // Poisson input events per neuron per second
+    inputRate: 0,       // spontaneous Poisson input per neuron per second (0 = silent until touched)
+    touchRadius: 16,    // px: the pointer fires a neuron this close to it
+    tapRadius: 28,      // px: same for a tap on touch screens
     speed: 150,         // packet speed (px/s)
     inhibitory: 0.2,    // fraction of inhibitory neurons
     maxPackets: 500,
@@ -157,7 +159,7 @@
     [this.cv, this.layer].forEach(function (c) { c.width = W * dpr; c.height = H * dpr; });
     this.cv.style.width = W + 'px'; this.cv.style.height = H + 'px';
 
-    var gap = W < 700 ? 92 : 124;
+    var gap = W < 700 ? 62 : 78;
     var nodes = [];
     for (var y = gap * 0.4; y < H + gap * 0.5; y += gap) {
       for (var x = gap * 0.4; x < W + gap * 0.5; x += gap) {
@@ -185,9 +187,10 @@
       });
     });
 
-    // Pick a random subset of neurons to show in the raster.
+    // Spread every neuron over the raster rows (a few per row, in random
+    // order), so any neuron that is touched shows up in the raster.
     var order = nodes.map(function (_, i) { return i; }).sort(function () { return Math.random() - 0.5; });
-    order.slice(0, P.rasterRows).forEach(function (idx, row) { nodes[idx].row = row; });
+    order.forEach(function (idx, k) { nodes[idx].row = k % P.rasterRows; });
 
     this.nodes = nodes;
     this.packets = [];
@@ -275,13 +278,16 @@
 
   Network.prototype.step = function (dt) {
     this.time += dt;
-    var decay = Math.exp(-dt / P.tau), pIn = P.inputRate * dt;
+    var decay = Math.exp(-dt / P.tau), pIn = P.inputRate * dt, busy = this.packets.length > 0;
     for (var i = 0; i < this.nodes.length; i++) {
       var n = this.nodes[i];
       n.v *= decay;
+      if (Math.abs(n.v) < 0.005) n.v = 0;
       n.flash = Math.max(0, n.flash - dt * 2.2);
-      if (Math.random() < pIn) this.inject(n, 0.5 + Math.random() * 0.6);
+      if (pIn && Math.random() < pIn) this.inject(n, 0.5 + Math.random() * 0.6);
+      if (n.v || n.flash) busy = true;
     }
+    this.busy = busy;
     var keep = [];
     for (var j = 0; j < this.packets.length; j++) {
       var p = this.packets[j];
@@ -387,18 +393,17 @@
     return;
   }
 
-  // Pointer events are also events: hovering injects current into the nearest neuron.
-  var lastPoke = 0;
-  window.addEventListener('pointermove', function (ev) {
-    var now = performance.now();
-    if (now - lastPoke < 90) return;
-    lastPoke = now;
-    var n = network.nearest(ev.clientX, ev.clientY, 120);
-    if (n) network.inject(n, 0.45);
-  }, { passive: true });
-  window.addEventListener('pointerdown', function (ev) {
-    var n = network.nearest(ev.clientX, ev.clientY, 80);
+  // The network is silent until touched: a neuron fires when the pointer
+  // reaches it, and its spikes travel on to its neighbours. Neurons hidden
+  // behind cards, the navigation, links or buttons cannot be touched.
+  function touch(ev, radius) {
+    if (ev.target && ev.target.closest && ev.target.closest('.card, .nav, a, button')) return;
+    var n = network.nearest(ev.clientX, ev.clientY, radius);
     if (n && network.time - n.last >= P.refractory) network.fire(n);
+  }
+  window.addEventListener('pointermove', function (ev) { touch(ev, P.touchRadius); }, { passive: true });
+  window.addEventListener('pointerdown', function (ev) {
+    touch(ev, ev.pointerType === 'mouse' ? P.touchRadius : P.tapRadius);
   }, { passive: true });
 
   var running = true, prev = performance.now(), lastRate = 0;
@@ -407,8 +412,13 @@
     var dt = Math.min((now - prev) / 1000, 0.05);
     prev = now;
     network.step(dt);
-    network.draw();
-    if (raster) raster.draw(network);
+    // Redraw only while something is happening (plus one frame to settle).
+    if (network.busy || network.wasBusy) network.draw();
+    network.wasBusy = network.busy;
+    if (raster && (network.spikes.length || raster.dirty)) {
+      raster.draw(network);
+      raster.dirty = network.spikes.length > 0;
+    }
     if (rateEl && now - lastRate > 400) {
       lastRate = now;
       var t0 = network.time - 2, k = 0;
