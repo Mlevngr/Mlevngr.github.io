@@ -22,8 +22,8 @@ interests:
   - { label: "Neuromorphic hardware",            color: mauve }
   - { label: "Event-driven & asynchronous design", color: peach }
   - { label: "Spiking neural networks",          color: pink }
-  - { label: "Asynchronous systems",                       color: teal }
-  - { label: "Algorithm-hardware co-design",     color: blue }
+  - { label: "Asynchronous systems",             color: teal }
+  - { label: "Soft-hardware co-design",     color: blue }
 
 # Buttons in the hero. `icon` is a Font Awesome 5 class.
 # Leave `url` empty (or delete the entry) to hide a button.
