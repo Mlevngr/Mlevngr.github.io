@@ -13,9 +13,10 @@ redirect_from:
 
 I'm a PhD candidate in the **Neuromorphic Edge Computing Systems (NECS) Lab** at
 **Eindhoven University of Technology**, supervised by Prof. Federico Corradi and
-Prof. Sander Stuijk. I work on **neuromorphic computing and asynchronous digital
-design**: I build *Spyqe*, a framework that takes asynchronous neuromorphic circuits
-from Python all the way to layout.
+Prof. Sander Stuijk. I work on **neuromorphic computing, asynchronous digital
+design and mixed-signal circuits** in the NWO-funded IMAGINE project: I build *Spyqe*,
+a framework that takes asynchronous neuromorphic circuits from Python all the way to
+layout, and I designed an RNPU chip that was taped out in IHP 130 nm.
 
 Before the PhD I received an M.Sc. in Electrical Engineering (Electronic Systems)
 from TU/e and a B.Sc. in Electrical Engineering and Automation from

@@ -9,11 +9,12 @@
   where: "NWO · UT · TU/e · Toyota · imec"
   date: "2024.09 - present"
   featured: false
-  tags: [Edge AI, Neuromorphic, Co-design]
+  tags: [Edge AI, Neuromorphic, Mixed-signal, Tape-out]
   bullets:
     - "NWO-funded consortium of UT, TU/e, Toyota and imec that co-designs devices, circuits, algorithms and systems for edge AI."
-    - "*Spyqe*: generates asynchronous neuromorphic circuits from Python to layout, across PDKs (IHP 130 nm, GF 22 nm)."
     - "*Beyond Static Power*: trade-offs between asynchronous and clock-gated integrate-and-fire layers in a standard-cell flow."
+    - "*Spyqe*: generates asynchronous neuromorphic circuits from Python to layout, across PDKs (IHP 130 nm, GF 22 nm)."
+    - "Mixed-signal *RNPU* (reconfigurable nonlinear processing unit): taped out in IHP 130 nm, porting to GF 22 nm."
   links: []
 
 - title: "Spyqe"
