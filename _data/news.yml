@@ -1,6 +1,8 @@
 # Newest first. `text` accepts inline Markdown (links, **bold**, ...).
 # Only the first `news_visible` items (see _config.yml) are shown; the rest
 # collapse behind a "show older" toggle.
+- date: "2024.09"
+  text: "Started as a PhD student at NECS Lab."
 
 - date: "2024.02"
   text: "Started as a teaching assistant for *Intelligent Architectures* at TU/e."

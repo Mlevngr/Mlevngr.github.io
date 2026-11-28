@@ -4,11 +4,22 @@
 #   links    optional buttons, e.g. code, report, slides
 #   featured true puts a highlighted border on the card
 
+- title: "Spyqe"
+  subtitle: "Asynchronous neuromorphic circuits design framework"
+  where: "NECS Lab, TU/e"
+  date: "2024.09 - present"
+  featured: true
+  tags: [Neuromorphic, Asynchronous, Digital Circuits Design]
+  bullets:
+    - "Asynchronous neuromorphic circuits design framework"
+  links:
+    - { label: "Publication", url: "https://research.tue.nl/p/en/research-outputs/scze5rqmr9f2-57f5257e-53b8-4371-88ce-c1f9af6023e6" }
+
 - title: "BioSNN"
   subtitle: "Spiking CNN accelerator for genomic images"
   where: "NECS Lab, TU/e"
   date: "2023.07 – 2023.10"
-  featured: true
+  featured: false
   tags: [SNN, Python, Vitis HLS, Vivado, FPGA]
   bullets:
     - "Designed and optimised a spiking convolutional neural network that reaches comparable accuracy on genomic image classification."

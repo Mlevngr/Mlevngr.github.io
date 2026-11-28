@@ -28,7 +28,7 @@ interests:
 # Buttons in the hero. `icon` is a Font Awesome 5 class.
 # Leave `url` empty (or delete the entry) to hide a button.
 links:
-  - { label: "CV",       url: "/files/CV.pdf",                          icon: "fas fa-file-pdf", primary: true }
+  - { label: "CV",       url: "https://mlevngr.github.io/cv/Zhanbo_Shen_CV.pdf", icon: "fas fa-file-pdf", primary: true }  # built from github.com/Mlevngr/cv
   - { label: "Email",    url: "mailto:z.shen1@student.tue.nl",          icon: "fas fa-envelope" }
   - { label: "GitHub",   url: "https://github.com/Mlevngr",             icon: "fab fa-github" }
   - { label: "LinkedIn", url: "https://www.linkedin.com/in/zhanbo-shen", icon: "fab fa-linkedin" }
