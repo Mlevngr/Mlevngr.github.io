@@ -3,16 +3,17 @@
 #   end      leave empty or write "Present" for ongoing positions
 #   bullets  list of inline-Markdown strings
 
-- role: "Research Student"
-  org: "Electronic Systems group, TU/e"
-  org_url: "https://www.tue.nl/en/research/research-groups/electronic-systems"
+- role: "PhD Student"
+  org: "Neuromorphic Edge Computing Systems Lab (NECS), TU/e"
+  org_url: "https://www.tue.nl/en/research/research-groups/electronic-systems/neuromorphic-edge-computing-systems-lab"
   location: "Eindhoven, NL"
-  start: "2023.11"
+  start: "2024.9"
   end: "Present"
   kind: research
   bullets:
-    - "Building reprogrammable hardware for spiking neural networks."
-    - "With Prof. [Federico Corradi](https://www.tue.nl/en/research/researchers/federico-corradi), Prof. [Manil Dev Gomony](https://www.tue.nl/en/research/researchers/manil-dev-gomony) and Prof. [Henk Corporaal](https://www.tue.nl/en/research/researchers/henk-corporaal)."
+    - "Neuromorphic computing"
+    - "Asynchronous digital design"
+    - "With Prof. [Federico Corradi](https://www.tue.nl/en/research/researchers/federico-corradi), Prof. [Sander Stuijk](https://www.tue.nl/en/research/researchers/sander-stuijk)"
 
 - role: "Teaching Assistant"
   org: "Eindhoven University of Technology"

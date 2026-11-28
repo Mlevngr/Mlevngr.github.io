@@ -4,7 +4,7 @@
 # ---------------------------------------------------------------------------
 
 title       : "Zhanbo Shen (沈展博)"
-description : "Neuromorphic and event-driven hardware. MSc Electrical Engineering at Eindhoven University of Technology."
+description : "Event-driven Neuromorphic system designer"
 url         : "https://mlevngr.github.io"
 baseurl     : ""
 repository  : "Mlevngr/Mlevngr.github.io"
@@ -23,7 +23,7 @@ baidu_site_verification  :
 
 author:
   name  : "Zhanbo Shen"
-  email : "z.shen1@student.tue.nl"
+  email : "z.shen1@tue.nl"
 
 # Build ---------------------------------------------------------------------
 include: [_pages, files]
