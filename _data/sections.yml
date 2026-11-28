@@ -1,0 +1,20 @@
+# ---------------------------------------------------------------------------
+# Order and visibility of the homepage sections.
+#
+#   id      anchor in the URL (/#news) and navigation target
+#   title   heading shown on the page and in the navigation bar
+#   tag     small monospace label next to the heading
+#   data    file in _data/ that holds the entries (without .yml)
+#   layout  template in _includes/sections/ used to render them
+#   show    set to false to hide a section without deleting its data
+#
+# A section whose data file is empty is hidden automatically, so you can keep
+# e.g. publications.yml around until the first paper is out.
+# ---------------------------------------------------------------------------
+
+- { id: news,         title: "News",         tag: "event_log",  data: news,         layout: news,         show: true }
+- { id: publications, title: "Publications", tag: "papers",     data: publications, layout: publications, show: true }
+- { id: experience,   title: "Experience",   tag: "spike_train", data: experience,  layout: timeline,     show: true }
+- { id: projects,     title: "Projects",     tag: "modules",    data: projects,     layout: projects,     show: true }
+- { id: education,    title: "Education",    tag: "training",   data: education,    layout: education,    show: true }
+- { id: skills,       title: "Skills",       tag: "toolchain",  data: skills,       layout: skills,       show: true }

@@ -1,0 +1,57 @@
+{% assign p = site.data.profile %}
+<section class="hero" id="about">
+  <div class="hero__id card">
+    <figure class="chip" aria-hidden="false">
+      <span class="chip__pins chip__pins--t"></span>
+      <span class="chip__pins chip__pins--r"></span>
+      <span class="chip__pins chip__pins--b"></span>
+      <span class="chip__pins chip__pins--l"></span>
+      <span class="chip__die">
+        <img src="{{ p.avatar | relative_url }}" alt="Portrait of {{ p.name }}" width="220" height="220">
+      </span>
+      <span class="chip__dot" aria-hidden="true"></span>
+    </figure>
+    <p class="chip__label mono">{{ p.chip_label }}</p>
+
+    <h1 class="hero__name">{{ p.name }}{% if p.name_local %} <span class="hero__local">{{ p.name_local }}</span>{% endif %}</h1>
+    <p class="hero__role">{{ p.role }}</p>
+    <p class="hero__aff">
+      <i class="fas fa-university"></i>
+      {% if p.affiliation_url %}<a href="{{ p.affiliation_url }}">{{ p.affiliation }}</a>{% else %}{{ p.affiliation }}{% endif %}
+    </p>
+    {% if p.location %}<p class="hero__aff"><i class="fas fa-map-marker-alt"></i> {{ p.location }}</p>{% endif %}
+
+    <div class="hero__links">
+      {% for l in p.links %}{% if l.url and l.url != "" %}
+        {% assign href = l.url %}
+        {% assign first = l.url | slice: 0 %}
+        {% if first == "/" %}{% assign href = l.url | relative_url %}{% endif %}
+        <a class="btn{% if l.primary %} btn--primary{% endif %}" href="{{ href }}"><i class="{{ l.icon }}"></i><span>{{ l.label }}</span></a>
+      {% endif %}{% endfor %}
+    </div>
+  </div>
+
+  <div class="hero__main">
+    <div class="card hero__about">
+      <p class="mono hero__motto"><span class="prompt">&gt;</span> {{ p.motto }}<span class="caret" aria-hidden="true"></span></p>
+      <div class="prose">{{ include.about }}</div>
+      <ul class="chips">
+        {% for i in p.interests %}<li class="chip-tag" style="--c: var(--{{ i.color | default: 'mauve' }})">{{ i.label }}</li>{% endfor %}
+      </ul>
+    </div>
+
+    {% if site.snn_background %}
+    <div class="card raster" aria-hidden="true">
+      <div class="raster__head mono">
+        <span><span class="led"></span> spike raster · live</span>
+        <span><b id="raster-rate">0</b> ev/s</span>
+      </div>
+      <canvas id="raster" height="120"></canvas>
+      <div class="raster__foot mono">
+        <span>LIF neurons · AER packets · no global clock</span>
+        <span class="hint">move the cursor over the background to inject events</span>
+      </div>
+    </div>
+    {% endif %}
+  </div>
+</section>

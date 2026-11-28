@@ -1,0 +1,7 @@
+---
+# Font Awesome 5 (solid + brands), compiled from _sass/vendor/font-awesome.
+---
+$fa-font-path: "../fonts";
+@import "vendor/font-awesome/fontawesome";
+@import "vendor/font-awesome/solid";
+@import "vendor/font-awesome/brands";

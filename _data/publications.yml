@@ -1,0 +1,15 @@
+# Newest first. The section stays hidden while this list is empty.
+# Remove the [] below and uncomment / copy the template to add a paper.
+#
+# - title: "Title of the paper"
+#   authors: "**Zhanbo Shen**, Co Author, Federico Corradi"   # inline Markdown
+#   venue: "ISCAS 2026"
+#   year: 2026
+#   badge: "Conference"            # optional short label, e.g. Conference / Journal / Preprint
+#   image: "/images/papers/xxx.png" # optional teaser image
+#   links:
+#     - { label: "PDF",  url: "/files/papers/xxx.pdf" }
+#     - { label: "Code", url: "https://github.com/Mlevngr/xxx" }
+#   note: "One sentence about the contribution."             # optional
+
+[]

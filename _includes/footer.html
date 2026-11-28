@@ -1,0 +1,8 @@
+{% assign p = site.data.profile %}
+<footer class="footer">
+  <div class="footer__inner mono">
+    <span>© {{ site.time | date: "%Y" }} {{ p.name }}</span>
+    <span class="muted">last event · {{ site.time | date: "%Y.%m.%d" }}</span>
+    <span class="muted">Jekyll · <a href="https://catppuccin.com/">Catppuccin</a></span>
+  </div>
+</footer>

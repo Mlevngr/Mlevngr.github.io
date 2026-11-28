@@ -1,0 +1,19 @@
+<div class="grid grid--edu">
+  {% for ed in include.items %}
+  <article class="card edu">
+    <header>
+      <time class="mono">{{ ed.start }} → {{ ed.end | default: "Present" }}</time>
+      <h3>{% if ed.school_url %}<a href="{{ ed.school_url }}">{{ ed.school }}</a>{% else %}{{ ed.school }}{% endif %}</h3>
+      <p class="edu__degree">{{ ed.degree }}{% if ed.track %} <span class="muted">· {{ ed.track }}</span>{% endif %}</p>
+      {% if ed.location %}<p class="muted small"><i class="fas fa-map-marker-alt"></i> {{ ed.location }}</p>{% endif %}
+    </header>
+    {% if ed.gpa %}
+      {% if ed.gpa_url %}<a class="gpa mono" href="{{ ed.gpa_url | relative_url }}">GPA {{ ed.gpa }} <i class="fas fa-external-link-alt"></i></a>
+      {% else %}<span class="gpa mono">GPA {{ ed.gpa }}</span>{% endif %}
+    {% endif %}
+    {% if ed.courses %}
+    <ul class="tags tags--soft">{% for c in ed.courses %}<li>{{ c }}</li>{% endfor %}</ul>
+    {% endif %}
+  </article>
+  {% endfor %}
+</div>

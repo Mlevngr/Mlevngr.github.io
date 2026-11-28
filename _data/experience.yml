@@ -1,0 +1,54 @@
+# Newest first.
+#   kind     research | teaching | industry | exchange  (sets the badge colour)
+#   end      leave empty or write "Present" for ongoing positions
+#   bullets  list of inline-Markdown strings
+
+- role: "Research Student"
+  org: "Electronic Systems group, TU/e"
+  org_url: "https://www.tue.nl/en/research/research-groups/electronic-systems"
+  location: "Eindhoven, NL"
+  start: "2023.11"
+  end: "Present"
+  kind: research
+  bullets:
+    - "Building reprogrammable hardware for spiking neural networks."
+    - "With Prof. [Federico Corradi](https://www.tue.nl/en/research/researchers/federico-corradi), Prof. [Manil Dev Gomony](https://www.tue.nl/en/research/researchers/manil-dev-gomony) and Prof. [Henk Corporaal](https://www.tue.nl/en/research/researchers/henk-corporaal)."
+
+- role: "Teaching Assistant"
+  org: "Eindhoven University of Technology"
+  org_url: "https://www.tue.nl/en/"
+  location: "Eindhoven, NL"
+  start: "2024.02"
+  end: "Present"
+  kind: teaching
+  bullets:
+    - "Teaching assistant for the course *Intelligent Architectures*."
+
+- role: "Research Intern"
+  org: "NECS Lab, TU/e"
+  org_url: "https://www.tue.nl/en/research/research-groups/electronic-systems/neuromorphic-edge-computing-systems-lab"
+  location: "Eindhoven, NL"
+  start: "2023.07"
+  end: "2023.10"
+  kind: research
+  bullets:
+    - "Designed a spiking convolutional neural network accelerator for genomic image classification (see *BioSNN* under Projects)."
+    - "Supervised by Federico Corradi (TU/e) and Nikolaos Alachiotis (University of Twente)."
+
+- role: "Management Trainee"
+  org: "China Tobacco Zhejiang Industrial Co., Ltd."
+  location: "Zhejiang, CN"
+  start: "2020.08"
+  end: "2022.06"
+  kind: industry
+  bullets:
+    - "Supervised and maintained the cigarette production system; fixed machinery and electrical faults."
+
+- role: "Summer Exchange Student"
+  org: "Seoul National University & Yonsei University"
+  location: "Seoul, KR"
+  start: "2018.08"
+  end: "2018.08"
+  kind: exchange
+  bullets:
+    - "Studied power transmission and motor optimisation."

@@ -1,0 +1,27 @@
+{% comment %} Event log: one row per news item, newest first. {% endcomment %}
+{% assign limit = site.news_visible | default: 5 %}
+<div class="card news">
+<ol class="evlog">
+  {% for n in include.items limit: limit %}
+  <li class="evlog__row">
+    <time class="mono">{{ n.date }}</time>
+    <span class="evlog__spike" aria-hidden="true"></span>
+    <p>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+  </li>
+  {% endfor %}
+</ol>
+{% if include.items.size > limit %}
+<details class="evlog__more">
+  <summary class="mono">show {{ include.items.size | minus: limit }} older events</summary>
+  <ol class="evlog">
+    {% for n in include.items offset: limit %}
+    <li class="evlog__row">
+      <time class="mono">{{ n.date }}</time>
+      <span class="evlog__spike" aria-hidden="true"></span>
+      <p>{{ n.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</p>
+    </li>
+    {% endfor %}
+  </ol>
+</details>
+{% endif %}
+</div>

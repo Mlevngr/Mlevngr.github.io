@@ -1,0 +1,17 @@
+# Each group becomes one card. `icon` is a Font Awesome 5 class.
+
+- group: "Hardware & EDA"
+  icon: "fas fa-microchip"
+  items: [Verilog, Xilinx Vivado, Xilinx Vitis HLS, "Cadence (Virtuoso, Incisive, Genus, Innovus)", Eclipse POOSL]
+
+- group: "Programming & ML"
+  icon: "fas fa-code"
+  items: [Python, C/C++, CUDA, PyTorch, MATLAB / Simulink]
+
+- group: "Tools"
+  icon: "fas fa-toolbox"
+  items: [Linux, Git / GitHub, LaTeX, MS Office]
+
+- group: "Languages"
+  icon: "fas fa-language"
+  items: ["Mandarin (native)", "English — IELTS 7.5 (L 8.5 · R 8 · W 6.5 · S 6)"]

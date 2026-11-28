@@ -1,0 +1,47 @@
+# Newest first.
+#   tags     tools / languages; they also drive the filter buttons above the grid
+#   where    lab, course or company the project belongs to
+#   links    optional buttons, e.g. code, report, slides
+#   featured true puts a highlighted border on the card
+
+- title: "BioSNN"
+  subtitle: "Spiking CNN accelerator for genomic images"
+  where: "NECS Lab, TU/e"
+  date: "2023.07 – 2023.10"
+  featured: true
+  tags: [SNN, Python, Vitis HLS, Vivado, FPGA]
+  bullets:
+    - "Designed and optimised a spiking convolutional neural network that reaches comparable accuracy on genomic image classification."
+    - "Translated the Python model into Vitis HLS, then debugged and synthesised it."
+    - "Deployed it on a PYNQ board with Vivado: high accuracy and throughput at low power."
+  links: []
+
+- title: "Low-power SoC"
+  subtitle: "MIPS core + AES on an AMBA bus"
+  where: "Systems on Silicon, TU/e"
+  date: "2023.05 – 2023.06"
+  tags: [Verilog, Cadence, ASIC]
+  bullets:
+    - "Designed a five-stage pipelined MIPS core, an AES encryption module and an AMBA-bus SoC in Verilog."
+    - "Simulated with Cadence Incisive, synthesised with Genus and placed & routed with Innovus."
+  links: []
+
+- title: "DNN optimisation & acceleration"
+  subtitle: "Quantisation, pruning and systolic arrays"
+  where: "Intelligent Architectures, TU/e"
+  date: "2023.02 – 2023.04"
+  tags: [Python, CUDA, Tensil, FPGA]
+  bullets:
+    - "Built a multilayer perceptron for MNIST classification."
+    - "Optimised VGG5 with quantisation and pruning, trading accuracy against compute."
+    - "Generated tensor compute units (systolic arrays) with Tensil AI and compiled and ran ML models on them."
+  links: []
+
+- title: "PMSM inter-turn short-circuit diagnosis"
+  subtitle: "Bachelor thesis"
+  where: "Zhejiang University"
+  date: "2020.01 – 2020.07"
+  tags: [MATLAB, Simulink]
+  bullets:
+    - "Detected and diagnosed inter-turn short circuits in permanent-magnet synchronous motors using Fourier analysis and a state observer in Simulink."
+  links: []

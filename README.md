@@ -1,72 +1,89 @@
+# mlevngr.github.io
 
-<h1 align="center">
-AcadHomepage
-</h1>
+Personal homepage of Zhanbo Shen: <https://mlevngr.github.io>
 
-<div align="center">
+A data-driven Jekyll site with an event-driven, neuromorphic look:
+Catppuccin Mocha / Latte themes, a live leaky-integrate-and-fire spiking
+network in the background (Poisson inputs, AER packets on 45° PCB traces,
+no global clock), and a spike raster in the hero. It builds on GitHub Pages
+as is, with no custom plugins and no extra build step.
 
-[![](https://img.shields.io/github/stars/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/forks/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/issues/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io)
-[![](https://img.shields.io/github/license/RayeRen/acad-homepage.github.io)](https://github.com/RayeRen/acad-homepage.github.io/blob/main/LICENSE)  | [中文文档](./docs/README-zh.md) 
-</div>
+## Updating the CV
 
-<p align="center">A Modern and Responsive Academic Personal Homepage</p>
+All content is in YAML files. Edit a file, push, and GitHub Pages rebuilds.
 
-<p align="center">
-    <br>
-    <img src="docs/screenshot.png" width="100%"/>
-    <br>
-</p>
+| What                         | File                       |
+| ---------------------------- | -------------------------- |
+| Name, photo, role, buttons   | `_data/profile.yml`        |
+| "About me" paragraph         | `_pages/about.md` (Markdown) |
+| News                         | `_data/news.yml`           |
+| Publications                 | `_data/publications.yml`   |
+| Positions, internships, TA   | `_data/experience.yml`     |
+| Projects                     | `_data/projects.yml`       |
+| Degrees                      | `_data/education.yml`      |
+| Skills                       | `_data/skills.yml`         |
+| Section order / visibility   | `_data/sections.yml`       |
+| PDFs (CV, grade lists, ...)  | `files/`                   |
 
-Some examples:
-- [Demo Page](https://rayeren.github.io/acad-homepage.github.io/)
-- [Personal Homepage of the author](https://rayeren.github.io/)
+Every data file starts with a comment that lists its fields. Lists are
+**newest first**. Text fields accept inline Markdown (`**bold**`,
+`[link](https://...)`, `*italic*`).
 
-## Key Features
-- **Automatically update google scholar citations**: using the google scholar crawler and github action, this REPO can update the author citations and publication citations automatically.
-- **Support Google analytics**: you can trace the traffics of your homepage by easy configuration.
-- **Responsive**: this homepage automatically adjust for different screen sizes and viewports.
-- **Beautiful and Simple Design**: this homepage is beautiful and simple, which is very suitable for academic personal homepage.
-- **SEO**: search Engine Optimization (SEO) helps search engines find the information you publish on your homepage easily, then rank it against similar websites.
+Typical edits:
 
-## Quick Start
+- **New news item:** add an entry at the top of `_data/news.yml`. Only the
+  newest `news_visible` items (see `_config.yml`) are shown; older ones fold
+  behind a "show older events" toggle.
+- **First paper:** replace the `[]` in `_data/publications.yml` with an entry
+  (a template is in the file). The Publications section and its menu link
+  appear automatically.
+- **New position:** add it to `_data/experience.yml`. `kind` (`research`,
+  `teaching`, `industry`, `exchange`) sets the colour; `end: Present` makes
+  its marker pulse.
+- **New CV PDF:** overwrite `files/CV.pdf`.
 
-1. Fork this REPO and rename to `USERNAME.github.io`, where `USERNAME` is your github USERNAME.
-1. Configure the google scholar citation crawler:
-    1. Find your google scholar ID in the url of your google scholar page (e.g., https://scholar.google.com/citations?user=SCHOLAR_ID), where `SCHOLAR_ID` is your google scholar ID.
-    1. Set GOOGLE_SCHOLAR_ID variable to your google scholar ID in `Settings -> Secrets -> Actions -> New repository secret` of the REPO website with `name=GOOGLE_SCHOLAR_ID` and `value=SCHOLAR_ID`.
-    1. Click the `Action` of the REPO website and enable the workflows by clicking *"I understand my workflows, go ahead and enable them"*. This github action will generate google scholar citation stats data `gs_data.json` in `google-scholar-stats` branch of your REPO. When you update your main branch, this action will be triggered. This action will also be trigger 08:00 UTC everyday.
-1. Generate favicon using [favicon-generator](https://redketchup.io/favicon-generator) and download all generated files to `REPO/images`.
-1. Modify the configuration of your homepage `_config.yml`:
-    1. `title`: the title of your homepage
-    1. `description`: the description of your homepage
-    1. `repository`: USER_NAME/REPO_NAME  
-    1. `google_analytics_id` (optional): google analytics ID
-    1. SEO Related keys (optional): get these keys from search engine consoles (e.g. Google, Bing and Baidu) and paste here.
-    1. `author`: the author information of this homepage, including some other websites, emails, city and univeristy.
-    1. More configuration details are described in the comments.
-1. Add your homepage content in `_pages/about.md`.
-    1. You can use html+markdown syntax just same as jekyll.
-    1. You can use a `<span>` tag with class `show_paper_citations` and attribute `data` to display the citations of your paper. Set the data to the google scholar paper ID. For
-        ```html
-        <span class='show_paper_citations' data='DhtAFkwAAAAJ:ALROH1vI_8AC'></span>
-        ``` 
-        > Q: How to get the google scholar paper ID?   
-        > A: Enter your google scholar homepage and click the paper name. Then you can see the paper ID from `citation_for_view=XXXX`, where `XXXX` is the required paper ID.
-1. Your page will be published at `https://USERNAME.github.io`.
+The page also prints cleanly: *Print → Save as PDF* gives a one-column CV in
+the Latte palette without the animation and navigation.
 
-## Debug Locally
+## Adding a new kind of section
 
-1. Clone your REPO to local using `git clone`.
-1. Install Jekyll building environment, including `Ruby`, `RubyGems`, `GCC` and `Make` following [the installation guide](https://jekyllrb.com/docs/installation/#requirements).
-1. Run `bash run_server.sh` to start Jekyll livereload server.
-1. Open http://127.0.0.1:4000 in your browser.
-1. If you change the source code of the website, the livereload server will automatically refresh.
-1. When you finish the modification of your homepage, `commit` your changings and `push` to your remote REPO using `git` command.
+1. Create `_data/<name>.yml` with the entries.
+2. Create `_includes/sections/<layout>.html`. It receives the entries as
+   `include.items`; copy `skills.html` or `education.html` as a start.
+3. Add a line to `_data/sections.yml`:
+   `- { id: talks, title: "Talks", tag: "broadcast", data: talks, layout: talks, show: true }`
 
-# Acknowledges
+The navigation bar and section numbering update by themselves.
 
-- AcadHomepage incorporates Font Awesome, which is distributed under the terms of the SIL OFL 1.1 and MIT License.
-- AcadHomepage is influenced by the github repo [mmistakes/minimal-mistakes](https://github.com/mmistakes/minimal-mistakes), which is distributed under the MIT License.
-- AcadHomepage is influenced by the github repo [academicpages/academicpages.github.io](https://github.com/academicpages/academicpages.github.io), which is distributed under the MIT License.
+## Look and behaviour
+
+- Colours: `assets/css/site.css`, top of the file. Both Catppuccin palettes are
+  defined as CSS variables; components use only the variables.
+- Default theme and the background animation: `default_theme` and
+  `snn_background` in `_config.yml`.
+- Network parameters (leak, threshold, input rate, packet speed, ...):
+  the `P` object in `assets/js/site.js`.
+- Visitors who ask for reduced motion get the static wiring only.
+
+## Local preview
+
+```sh
+bundle install
+./run_server.sh        # http://localhost:4000
+```
+
+## Layout
+
+```
+_config.yml            site settings
+_data/                 content (see above)
+_pages/about.md        homepage + About text
+_layouts/default.html  page shell: background canvas, nav, footer
+_layouts/home.html     hero + loop over _data/sections.yml
+_includes/             head, nav, hero, footer, sections/*.html
+assets/css/site.css    all styling
+assets/css/icons.scss  Font Awesome 5 (compiled by Jekyll)
+assets/js/site.js      theme, nav, project filter, spiking network
+```
+
+Originally forked from [AcadHomepage](https://github.com/RayeRen/acad-homepage.github.io) (MIT); the theme and layout have since been rewritten.

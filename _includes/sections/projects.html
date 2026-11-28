@@ -1,0 +1,27 @@
+{% comment %} Card grid; the filter buttons are built by site.js from data-tags. {% endcomment %}
+<div class="filter" id="project-filter" role="group" aria-label="Filter projects by tag" hidden></div>
+<div class="grid grid--projects" id="project-grid">
+  {% for pr in include.items %}
+  <article class="card project{% if pr.featured %} is-featured{% endif %}" data-tags="{{ pr.tags | join: '|' }}">
+    <span class="project__trace" aria-hidden="true"></span>
+    <header>
+      <p class="project__meta mono">{{ pr.date }}{% if pr.where %} · {{ pr.where }}{% endif %}</p>
+      <h3>{{ pr.title }}</h3>
+      {% if pr.subtitle %}<p class="project__sub">{{ pr.subtitle }}</p>{% endif %}
+    </header>
+    {% if pr.bullets %}
+    <ul class="bullets">
+      {% for b in pr.bullets %}<li>{{ b | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+    <footer>
+      <ul class="tags">{% for t in pr.tags %}<li>{{ t }}</li>{% endfor %}</ul>
+      {% if pr.links and pr.links.size > 0 %}
+      <div class="project__links">
+        {% for l in pr.links %}<a class="btn btn--sm" href="{{ l.url }}">{{ l.label }} <i class="fas fa-arrow-right"></i></a>{% endfor %}
+      </div>
+      {% endif %}
+    </footer>
+  </article>
+  {% endfor %}
+</div>

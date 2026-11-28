@@ -1,0 +1,8 @@
+<div class="grid grid--skills">
+  {% for g in include.items %}
+  <article class="card skill">
+    <h3><i class="{{ g.icon | default: 'fas fa-cog' }}"></i> {{ g.group }}</h3>
+    <ul class="tags">{% for s in g.items %}<li>{{ s }}</li>{% endfor %}</ul>
+  </article>
+  {% endfor %}
+</div>

@@ -1,0 +1,29 @@
+{% comment %} Vertical "axon" with one synapse per entry. {% endcomment %}
+<ol class="axon">
+  {% for e in include.items %}
+  {% assign end = e.end | default: "Present" %}
+  <li class="axon__item kind-{{ e.kind | default: 'research' }}{% if end == 'Present' %} is-live{% endif %}">
+    <span class="axon__node" aria-hidden="true"></span>
+    <article class="card axon__card">
+      <header>
+        <div>
+          <h3>{{ e.role }}</h3>
+          <p class="axon__org">
+            {% if e.org_url %}<a href="{{ e.org_url }}">{{ e.org }}</a>{% else %}{{ e.org }}{% endif %}
+            {% if e.location %}<span class="muted"> · {{ e.location }}</span>{% endif %}
+          </p>
+        </div>
+        <div class="axon__meta">
+          <span class="badge">{{ e.kind | default: 'research' }}</span>
+          <time class="mono">{{ e.start }}{% if e.start != end %} → {{ end }}{% endif %}</time>
+        </div>
+      </header>
+      {% if e.bullets %}
+      <ul class="bullets">
+        {% for b in e.bullets %}<li>{{ b | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endfor %}
+      </ul>
+      {% endif %}
+    </article>
+  </li>
+  {% endfor %}
+</ol>

@@ -1,0 +1,15 @@
+# Newest first. `text` accepts inline Markdown (links, **bold**, ...).
+# Only the first `news_visible` items (see _config.yml) are shown; the rest
+# collapse behind a "show older" toggle.
+
+- date: "2024.02"
+  text: "Started as a teaching assistant for *Intelligent Architectures* at TU/e."
+
+- date: "2023.11"
+  text: "Finished my internship at NECS Lab and started research on a reconfigurable spiking-neural-network hardware template in the Electronic Systems group at TU/e."
+
+- date: "2023.07"
+  text: "Joined the **[NECS Lab](https://www.tue.nl/en/research/research-groups/electronic-systems/neuromorphic-edge-computing-systems-lab)** as an intern for 3.5 months, supervised by [Federico Corradi](https://www.linkedin.com/in/federico-corradi-19a69a17) (TU/e) and [Nikolaos Alachiotis](https://www.linkedin.com/in/nikolaos-alachiotis-99083532) (University of Twente)."
+
+- date: "2022.09"
+  text: "Started my MSc in Electrical Engineering at TU/e."

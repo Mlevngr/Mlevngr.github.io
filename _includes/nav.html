@@ -1,0 +1,27 @@
+{% assign p = site.data.profile %}
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a class="nav__brand" href="{{ '/' | relative_url }}#top" aria-label="Back to top">
+      <span class="nav__logo" aria-hidden="true"><i></i></span>
+      <span class="nav__name">{{ p.name }}</span>
+    </a>
+
+    <nav class="nav__links" id="nav-links" aria-label="Sections">
+      {% for section in site.data.sections %}
+        {% if section.show == false %}{% continue %}{% endif %}
+        {% assign items = site.data[section.data] %}
+        {% if items == nil or items.size == 0 %}{% continue %}{% endif %}
+        <a href="{{ '/' | relative_url }}#{{ section.id }}" data-spy="{{ section.id }}">{{ section.title }}</a>
+      {% endfor %}
+    </nav>
+
+    <div class="nav__actions">
+      <button class="icon-btn" id="theme-toggle" type="button" aria-label="Switch colour theme" title="Mocha / Latte">
+        <i class="fas fa-moon" data-show="mocha"></i><i class="fas fa-sun" data-show="latte"></i>
+      </button>
+      <button class="icon-btn nav__burger" id="nav-burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav-links">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</header>

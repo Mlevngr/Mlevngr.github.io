@@ -1,163 +1,65 @@
-# Welcome to Jekyll!
-#
-# This config file is meant for settings that affect your entire site, values
-# which you are expected to set up once and rarely need to edit after that.
-# For technical reasons, this file is *NOT* reloaded automatically when you use
-# `jekyll serve`. If you change this file, please restart the server process.
+# ---------------------------------------------------------------------------
+# Site-wide settings. Restart `jekyll serve` after editing this file.
+# Homepage *content* lives in _data/*.yml and _pages/about.md, not here.
+# ---------------------------------------------------------------------------
 
-# Site Settings
-title                    : "Zhanbo Shen(沈展博)"
-description              : "Second-year Master in Electrical Engneering."
-repository               : "Mlevngr/Mlevngr.github.io"
-google_scholar_stats_use_cdn : False
+title       : "Zhanbo Shen (沈展博)"
+description : "Neuromorphic and event-driven hardware. MSc Electrical Engineering at Eindhoven University of Technology."
+url         : "https://mlevngr.github.io"
+baseurl     : ""
+repository  : "Mlevngr/Mlevngr.github.io"
+lang        : en
 
-# google analytics
-google_analytics_id      :  # get google_analytics_id from https://analytics.google.com/analytics/
+# Homepage behaviour
+news_visible   : 5      # news items shown before the "show older" toggle
+default_theme  : auto   # auto (follow the OS) | mocha (dark) | latte (light)
+snn_background : true   # animated spiking-network background
 
-# SEO Related
-google_site_verification :  # get google_site_verification from https://search.google.com/search-console/about
-bing_site_verification   :  # get bing_site_verification from https://www.bing.com/webmasters/about
-baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.baidu.com/login/index?u=/site/index
+# Optional services (leave empty to disable)
+google_analytics_id      :
+google_site_verification :
+bing_site_verification   :
+baidu_site_verification  :
 
-# Site Author
 author:
-  name             : "Zhanbo Shen(沈展博)"
-  avatar           : "images/Smile.jpg"
-  bio              : "Eindhoven University of Technology"
-  location         : "Eindhoven, the Netherlands"
-  employer         :
-  pubmed           : 
-  googlescholar    : #"https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
-  email            : "z.shen1@student.tue.nl"
-  researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
-  uri              :
-  bitbucket        :
-  codepen          :
-  dribbble         :
-  flickr           :
-  facebook         :
-  foursquare       :
-  github           : "Mlevngr"
-  google_plus      :
-  keybase          :
-  instagram        :
-  impactstory      : # e.g., "https://profiles.impactstory.org/u/xxxx-xxxx-xxxx-xxxx"
-  lastfm           :
-  linkedin         : "zhanbo-shen"
-  dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # e.g., "https://orcid.org/xxxx"
-  pinterest        :
-  soundcloud       :
-  stackoverflow    : # http://stackoverflow.com/users/123456/username
-  steam            : 76561198320308915
-  tumblr           :
-  twitter          : 
-  vine             :
-  weibo            :
-  xing             :
-  youtube          :
-  wikipedia        :
+  name  : "Zhanbo Shen"
+  email : "z.shen1@student.tue.nl"
 
-
-# Reading Files
-include:
-  - .htaccess
-  - _pages
-  - files
+# Build ---------------------------------------------------------------------
+include: [_pages, files]
 exclude:
-  - docs
-  - google_scholar_crawler
-  - "*.sublime-project"
-  - "*.sublime-workspace"
-  - .asset-cache
-  - .bundle
-  - .jekyll-assets-cache
-  - .sass-cache
-  - .github
-  - CHANGELOG
-  - Capfile
-  - Gemfile
-  - Gruntfile.js
+  - README.md
   - LICENSE
-  - README
-  - Rakefile
-  - assets/js/_main.js
-  - assets/js/plugins
-  - assets/js/vendor
-  - config
-  - gulpfile.js
-  - log
-  - node_modules
-  - package.json
-  - tmp
+  - Gemfile
+  - Gemfile.lock
+  - run_server.sh
+  - google_scholar_crawler
+  - .github
   - vendor
-keep_files:
-  - .git
-  - .svn
-encoding: "utf-8"
-markdown_ext: "markdown,mkdown,mkdn,mkd,md"
+  - node_modules
+  - .sass-cache
+  - .jekyll-cache
 
-
-# Conversion
 markdown: kramdown
 highlighter: rouge
-lsi: false
-excerpt_separator: "\n\n"
-incremental: false
-
-
-# Markdown Processing
 kramdown:
   input: GFM
   hard_wrap: false
   auto_ids: true
-  footnote_nr: 1
-  entity_output: as_char
-  toc_levels: 1..6
   smart_quotes: lsquo,rsquo,ldquo,rdquo
-  enable_coderay: false
 
-# Defaults
 defaults:
-  # _pages
-  - scope:
-      path: ""
-      type: pages
-    values:
-      layout: default
-      author_profile: true
+  - scope: { path: "", type: pages }
+    values: { layout: default }
 
-
-# Sass/SCSS
 sass:
   sass_dir: _sass
-  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
+  style: compressed
 
-
-# Outputting
 permalink: /:categories/:title/
-timezone: Asia/Shanghai # http://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+timezone: Europe/Amsterdam
 
-
-# Plugins
 plugins:
-  - jekyll-paginate
   - jekyll-sitemap
-  - jekyll-gist
   - jekyll-feed
   - jekyll-redirect-from
-# mimic GitHub Pages with --safe
-whitelist:
-  - jekyll-paginate
-  - jekyll-sitemap
-  - jekyll-gist
-  - jekyll-feed
-  - jemoji
-
-
-# HTML Compression
-# - http://jch.penibelst.de/
-compress_html:
-  clippings: all
-  ignore:
-    envs: development
