@@ -16,7 +16,8 @@ I'm a PhD candidate in the **Neuromorphic Edge Computing Systems (NECS) Lab** at
 Prof. Sander Stuijk. I work on **neuromorphic computing, asynchronous digital
 design and mixed-signal circuits** in the NWO-funded IMAGINE project: I build *Spyqe*,
 a framework that takes asynchronous neuromorphic circuits from Python all the way to
-layout, and I designed an RNPU chip that was taped out in IHP 130 nm.
+layout, and I designed the full mixed-signal control and readout chip for reconfigurable
+nonlinear processing units (RNPUs), taped out in IHP 130 nm.
 
 Before the PhD I received an M.Sc. in Electrical Engineering (Electronic Systems)
 from TU/e and a B.Sc. in Electrical Engineering and Automation from
