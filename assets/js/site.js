@@ -159,7 +159,7 @@
     [this.cv, this.layer].forEach(function (c) { c.width = W * dpr; c.height = H * dpr; });
     this.cv.style.width = W + 'px'; this.cv.style.height = H + 'px';
 
-    var gap = W < 700 ? 62 : 78;
+    var gap = W < 700 ? 46 : 58;
     var nodes = [];
     for (var y = gap * 0.4; y < H + gap * 0.5; y += gap) {
       for (var x = gap * 0.4; x < W + gap * 0.5; x += gap) {
@@ -364,6 +364,7 @@
     this.W = this.cv.clientWidth; this.H = this.cv.clientHeight;
     this.cv.width = this.W * dpr; this.cv.height = this.H * dpr;
     this.ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    this.dirty = true;   // draw the empty grid once, even before any spike
   };
   Raster.prototype.draw = function (net) {
     var c = this.ctx, W = this.W, H = this.H, rows = P.rasterRows, now = net.time;
