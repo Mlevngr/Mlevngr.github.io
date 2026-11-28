@@ -12,6 +12,14 @@
 #     - { label: "Code", url: "https://github.com/Mlevngr/xxx" }
 #   note: "One sentence about the contribution."             # optional
 
+- title: "Beyond Static Power: Asynchronous vs. Clock-Gated Integrate-and-Fire Layers in a Standard-Cell Flow"
+  authors: "**Zhanbo Shen**, Henk Corporaal, Sander Stuijk, Federico Corradi"
+  venue: "IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)"
+  year: 2026
+  badge: "Conference"
+  links:
+    - { label: "Scholar", url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=esgE3gcAAAAJ&citation_for_view=esgE3gcAAAAJ:d1gkVwhDpl0C" }
+
 - title: "From Python to Layout: The Spyqe Framework for Generating Asynchronous Neuromorphic Circuits"
   authors: "**Zhanbo Shen**, Sander Stuijk, Federico Corradi"
   venue: "IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)"
@@ -20,14 +28,6 @@
   links:
     - { label: "TU/e Research Portal", url: "https://research.tue.nl/p/en/research-outputs/scze5rqmr9f2-57f5257e-53b8-4371-88ce-c1f9af6023e6" }
     - { label: "Scholar", url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=esgE3gcAAAAJ&citation_for_view=esgE3gcAAAAJ:9yKSN-GCB0IC" }
-
-- title: "Beyond Static Power: Asynchronous vs. Clock-Gated Integrate-and-Fire Layers in a Standard-Cell Flow"
-  authors: "**Zhanbo Shen**, Henk Corporaal, Sander Stuijk, Federico Corradi"
-  venue: "IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip (MCSoC)"
-  year: 2026
-  badge: "Conference"
-  links:
-    - { label: "Scholar", url: "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=esgE3gcAAAAJ&citation_for_view=esgE3gcAAAAJ:d1gkVwhDpl0C" }
 
 - title: "Spike Vision: A Fully Spiking Neural Network Transformer-Inspired Model for Dynamic Vision Sensors"
   authors: "**Zhanbo Shen**, Federico Corradi"
