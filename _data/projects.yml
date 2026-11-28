@@ -4,6 +4,17 @@
 #   links    optional buttons, e.g. code, report, slides
 #   featured true puts a highlighted border on the card
 
+- title: "IMAGINE"
+  subtitle: "Device-to-system co-design for edge AI"
+  where: "NWO · UT · TU/e · Toyota · imec"
+  date: "2024.09 - present"
+  featured: false
+  tags: [Edge AI, Neuromorphic, Co-design]
+  bullets:
+    - "NWO-funded consortium of UT, TU/e, Toyota and imec that co-designs device technology, analogue and digital circuits, algorithms and systems for edge AI, from reactive systems and autonomous driving to industrial inspection."
+    - "My part: event-driven, asynchronous digital neuromorphic hardware (see *Spyqe*)."
+  links: []
+
 - title: "Spyqe"
   subtitle: "Asynchronous neuromorphic circuits design framework"
   where: "NECS Lab, TU/e"
