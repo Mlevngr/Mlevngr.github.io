@@ -18,9 +18,13 @@
 {% if site.bing_site_verification %}<meta name="msvalidate.01" content="{{ site.bing_site_verification }}">{% endif %}
 {% if site.baidu_site_verification %}<meta name="baidu-site-verification" content="{{ site.baidu_site_verification }}">{% endif %}
 
-<link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}">
-<link rel="icon" type="image/png" sizes="16x16" href="{{ '/images/favicon-16x16.png' | relative_url }}">
-<link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon.png' | relative_url }}">
+{% comment %} Bump ?v= after replacing the icon files; browsers cache favicons hard. {% endcomment %}
+<link rel="icon" href="{{ '/images/favicon.ico' | relative_url }}?v=2" sizes="32x32">
+<link rel="icon" href="{{ '/images/favicon.svg' | relative_url }}?v=2" type="image/svg+xml">
+<link rel="icon" type="image/png" sizes="32x32" href="{{ '/images/favicon-32x32.png' | relative_url }}?v=2">
+<link rel="icon" type="image/png" sizes="16x16" href="{{ '/images/favicon-16x16.png' | relative_url }}?v=2">
+<link rel="apple-touch-icon" sizes="180x180" href="{{ '/images/apple-touch-icon.png' | relative_url }}?v=2">
+<link rel="manifest" href="{{ '/images/site.webmanifest' | relative_url }}">
 <meta name="theme-color" content="#1e1e2e" media="(prefers-color-scheme: dark)">
 <meta name="theme-color" content="#eff1f5" media="(prefers-color-scheme: light)">
 

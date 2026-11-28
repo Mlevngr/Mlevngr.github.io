@@ -64,6 +64,22 @@ The navigation bar and section numbering update by themselves.
 - Network parameters (leak, threshold, input rate, packet speed, ...):
   the `P` object in `assets/js/site.js`.
 - Visitors who ask for reduced motion get the static wiring only.
+- Tab icon: `images/favicon.svg` is the source. After editing it, regenerate
+  the PNG/ICO fallbacks (ImageMagick with librsvg) and bump `?v=` in
+  `_includes/head.html`:
+
+  ```sh
+  cd images
+  for s in 32 192 512; do
+    n=$([ $s = 32 ] && echo favicon-32x32.png || echo android-chrome-${s}x${s}.png)
+    magick -background none -density $((s*6)) favicon.svg -resize ${s}x${s} -strip $n
+  done
+  magick -size 180x180 xc:'#1e1e2e' \( -background none -density 1080 favicon.svg -resize 150x150 \) \
+         -gravity center -composite -strip apple-touch-icon.png
+  ```
+
+  `favicon-16x16.png` and `favicon.ico` use a simplified drawing (no pins,
+  thicker stroke) so they stay legible at 16 px.
 
 ## Local preview
 

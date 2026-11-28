@@ -5,10 +5,10 @@
 
 name: "Zhanbo Shen"
 name_local: "沈展博"
-avatar: "/images/Smile.jpg"
+avatar: "/images/avatar.jpg"      # square crop of images/ZhanboShen.jpg
 chip_label: "U1 · ZS"            # silkscreen label printed under the avatar "chip"
 
-role: "MSc Electrical Engineering · Electronic Systems"
+role: "PhD student NECS lab · Electronic Systems · Electrical Engineering"
 affiliation: "Eindhoven University of Technology"
 affiliation_url: "https://www.tue.nl/en/"
 location: "Eindhoven, the Netherlands"
@@ -22,7 +22,7 @@ interests:
   - { label: "Neuromorphic hardware",            color: mauve }
   - { label: "Event-driven & asynchronous design", color: peach }
   - { label: "Spiking neural networks",          color: pink }
-  - { label: "FPGA / HLS",                       color: teal }
+  - { label: "Asynchronous systems",                       color: teal }
   - { label: "Algorithm-hardware co-design",     color: blue }
 
 # Buttons in the hero. `icon` is a Font Awesome 5 class.
@@ -32,5 +32,5 @@ links:
   - { label: "Email",    url: "mailto:z.shen1@student.tue.nl",          icon: "fas fa-envelope" }
   - { label: "GitHub",   url: "https://github.com/Mlevngr",             icon: "fab fa-github" }
   - { label: "LinkedIn", url: "https://www.linkedin.com/in/zhanbo-shen", icon: "fab fa-linkedin" }
-  # - { label: "Scholar", url: "https://scholar.google.com/citations?user=XXXX", icon: "ai ai-google-scholar" }
-  # - { label: "ORCID",   url: "https://orcid.org/0000-0000-0000-0000",          icon: "ai ai-orcid" }
+  - { label: "Scholar", url: "https://scholar.google.com/citations?hl=zh-CN&user=esgE3gcAAAAJ", icon: "ai ai-google-scholar" }
+  - { label: "ORCID",   url: "https://orcid.org/0009-0007-8275-9297",          icon: "ai ai-orcid" }
