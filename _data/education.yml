@@ -1,5 +1,5 @@
 # Newest first.
-#   gpa, gpa_url  optional; left out on purpose
+#   gpa      optional; shown as plain text (no transcript is published)
 
 - school: "Eindhoven University of Technology"
   school_url: "https://www.tue.nl/en/"
@@ -8,6 +8,7 @@
   track: "Electronic Systems"
   start: "2022.09"
   end: "2024.08"
+  gpa: "7.4 / 10"
   courses:
     - Embedded Computer Architecture
     - Electronic Design Automation
@@ -23,6 +24,7 @@
   track: "Motor System and Control"
   start: "2016.09"
   end: "2020.07"
+  gpa: "3.3 / 4.0"
   courses:
     - Signal Analysis and Processing
     - Modelling and Analysis of Electric Machines and Drives
